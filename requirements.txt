@@ -2,3 +2,10 @@
 # Lab 5 (neural models) needs these. CPU is enough, no GPU required.
 numpy>=1.24
 torch>=2.0
+# llm_bn.ipynb and transformers.ipynb need these too. They download models on
+# the first run. They were run on a GPU; a CPU should work but will be slower.
+pgmpy>=1.1.2
+pandas
+transformers>=5.0
+accelerate
+sentencepiece
